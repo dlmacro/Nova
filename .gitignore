@@ -1,0 +1,8 @@
+node_modules
+dist
+release
+landing
+keygen.html
+.claude
+*.local
+.DS_Store
